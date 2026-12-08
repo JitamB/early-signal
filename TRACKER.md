@@ -2,7 +2,7 @@
 **Candidate:** Jitam Barman | **Institute:** IIT Kharagpur (Dual Degree 5Y, Metallurgical + CS Minor + AI Micro-spec)  
 **Domains:** Data Science, ML/DL, GenAI/LLMs, NLP/CV, Analytics, Quant  
 **Total Target Companies Tracked:** **125**  
-**Last Updated:** 08 Dec 2026, 02:19 IST
+**Last Updated:** 08 Dec 2026, 14:39 IST
 
 ---
 
